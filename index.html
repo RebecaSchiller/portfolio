@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebeca Schiller | Content marketing and communications portfolio</title>
+<meta name="description" content="Case studies, writing samples and AI tools from Rebeca Schiller, a content marketing and communications director in Washington, DC.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rebeca Schiller | Content marketing and communications portfolio">
+<meta property="og:description" content="Case studies, writing samples and AI tools from Rebeca Schiller, a content marketing and communications director in Washington, DC.">
+<meta property="og:url" content="https://rebecaschiller.github.io/portfolio/">
+<meta property="og:image" content="https://rebecaschiller.github.io/portfolio/images/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root { --ocean:#002366; --horizon:#3A6DB5; --mist:#D6E4F5; --ink:#1A1F2E; --slate:#4A5568; --gold:#FFC02E; --paper:#FDFDFC; }
+body { font-family:'Josefin Sans', 'Trebuchet MS', sans-serif; }
+section { padding:96px 112px; background:#FDFDFC; color:#1A1F2E; }
+h1, h2, h3, p { margin:0; }
+h2 { font-size:88px; line-height:1.02; font-weight:700; color:#1A1F2E; }
+h3 { font-size:36px; line-height:1.2; font-weight:700; color:#1A1F2E; }
+p { font-size:32px; line-height:1.38; }
+.bubble { position:absolute; box-sizing:border-box; border-radius:44px; display:flex; flex-direction:column; justify-content:center; }
+.bubble .num { font-size:200px; line-height:0.95; font-weight:700; white-space:nowrap; }
+.bubble .say { font-size:40px; line-height:1.22; font-weight:600; }
+.bubble .when { font-size:28px; line-height:1.3; }
+.story { position:absolute; left:112px; top:96px; width:900px; display:flex; flex-direction:column; gap:30px; }
+.story .org { font-size:34px; line-height:1.2; font-weight:600; color:#3A6DB5; }
+.story .head { font-size:72px; line-height:1.04; font-weight:700; }
+.story .lead { font-size:36px; line-height:1.36; }
+.story .also { font-size:28px; line-height:1.4; color:#4A5568; }
+.small { font-size:26px; line-height:1.3; color:#4A5568; }
+@font-face { font-family:'Josefin Sans'; src:url(fonts/JosefinSans.ttf) format('truetype'); font-weight:100 700; font-display:swap; }
+html { background:#E9EDF3; -webkit-text-size-adjust:100%; }
+body { margin:0; }
+main { max-width:1440px; margin:0 auto; padding:24px 24px 96px; display:flex; flex-direction:column; gap:24px; }
+section { box-sizing:border-box; }
+.slide { aspect-ratio:16/9; overflow:hidden; position:relative; box-shadow:0 2px 14px rgba(26,31,46,0.14); }
+.slide > section { position:absolute; left:0; top:0; width:1920px; height:1080px; overflow:hidden; transform-origin:0 0; transform:scale(var(--s,0.72)); }
+.pdf { position:fixed; right:24px; bottom:24px; background:#FFC02E; color:#1A1F2E; font-weight:600; font-size:18px; line-height:1; padding:16px 20px 13px; border-radius:12px; text-decoration:none; box-shadow:0 2px 10px rgba(26,31,46,0.3); }
+.pdf:hover { background:#FFCF5F; }
+a:focus-visible { outline:3px solid #3A6DB5; outline-offset:3px; }
+@media screen and (max-width:760px) {
+  main { padding:0; gap:0; }
+  .slide { aspect-ratio:auto; box-shadow:none; }
+  .slide > section { position:relative; width:auto; height:auto; transform:none; zoom:0.54; padding:88px 48px; display:flex; flex-direction:column; gap:36px; }
+  section > *, section > div > div, .story { position:relative !important; left:auto !important; top:auto !important; width:auto !important; max-width:100%; }
+  section > img { height:auto !important; max-height:760px; }
+  .bubble { height:auto !important; margin-bottom:84px; }
+  .bubble svg { top:auto !important; bottom:-82px; left:64px !important; }
+  section > div > div { flex-wrap:wrap; }
+  section h3, section p { max-width:100%; }
+  #skills > div > div { gap:4px !important; }
+  #skills h3, #skills > div > div > p { width:100% !important; }
+  #cover { padding-top:0 !important; }
+  #cover > img { margin:0 -48px; width:calc(100% + 96px) !important; max-width:none; height:760px !important; max-height:none; object-position:78% 30%; }
+  #cover .bubble { margin-top:-110px; }
+  #cover .bubble svg { left:64px !important; }
+  #tools img, #blog > div > div > img { width:100% !important; height:auto !important; max-height:420px; }
+  #blog > div > div > div, #tools > div > div > div { width:100% !important; }
+  #samples > img { align-self:flex-start; width:78% !important; max-height:560px; object-position:top; }
+  #samples > img:nth-of-type(3) { margin-top:-8px; width:52% !important; }
+  #samples > img:nth-of-type(1) { order:1; } #samples > div:nth-of-type(1) { order:2; }
+  #samples > img:nth-of-type(2), #samples > img:nth-of-type(3) { order:3; } #samples > div:nth-of-type(2) { order:4; }
+  #samples > img:nth-of-type(4) { order:5; } #samples > div:nth-of-type(3) { order:6; }
+  #samples > img:nth-of-type(5) { order:7; } #samples > div:nth-of-type(4) { order:8; margin-bottom:0; }
+  #samples > div { margin-bottom:36px; }
+  #nlc > img, #dmi > img { order:0; }
+  #contact { padding-bottom:88px; }
+  #cover h1 { font-size:128px !important; }
+  #contact h2 { font-size:62px !important; }
+  .pdf { position:static; display:block; margin:24px; text-align:center; }
+}
+@media print {
+  @page { size:1920px 1080px; margin:0; }
+  html { background:none; }
+  main { display:block; max-width:none; padding:0; }
+  .slide { width:1920px; height:1080px; aspect-ratio:auto; box-shadow:none; break-after:page; break-inside:avoid; }
+  .slide:last-child { break-after:auto; }
+  .slide > section { transform:none; }
+  .pdf { display:none; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
+</style>
+</head>
+<body>
+<main>
+<div class="slide"><section id="cover" style="background:#38393B">
+<img src="images/rebeca-schiller.jpg" alt="Rebeca Schiller in a navy blazer and white top against a dark gray background" style="position:absolute; left:0; top:0; width:1920px; height:1080px; object-fit:cover">
+<div class="bubble" style="left:112px; top:150px; width:800px; height:580px; padding:48px 64px; background:#FDFDFC; color:#1A1F2E">
+<h1 style="font-size:148px; line-height:0.98; font-weight:700; color:#002366">Rebeca<br>Schiller</h1>
+<p style="font-size:42px; line-height:1.26; margin-top:32px">Strategy and storytelling, working as one team for mission-driven organizations</p>
+<svg aria-hidden="true" width="130" height="110" viewBox="0 0 130 110" style="position:absolute; left:590px; top:578px"><polygon points="0,0 110,0 130,110" fill="#FDFDFC"/></svg>
+</div>
+<p style="position:absolute; left:112px; top:900px; width:800px; font-size:36px; line-height:1.25; color:#FDFDFC">Content marketing and communications portfolio</p>
+</section></div>
+<div class="slide"><section id="results">
+<h2 style="position:absolute; left:112px; top:96px; width:800px">Results,<br>plainly stated</h2>
+<div class="bubble" style="left:112px; top:356px; width:860px; height:500px; padding:40px 56px; background:#002366; color:#FDFDFC">
+<p class="num" style="font-size:240px">30%</p>
+<p class="say">more conference registrations</p>
+<p class="when" style="margin-top:12px">Organization Development Network, over the prior year, on a $500 boosted-post budget</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:72px; top:498px"><polygon points="0,0 96,0 11,84" fill="#002366"/></svg>
+</div>
+<div class="bubble" style="left:1040px; top:96px; width:768px; height:372px; padding:40px 56px; background:#FFC02E; color:#1A1F2E">
+<p class="num" style="font-size:160px">36%</p>
+<p class="say">growth in monthly website views</p>
+<p class="when" style="margin-top:12px">National League of Cities, July 2022 to July 2023</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:600px; top:370px"><polygon points="0,0 96,0 84,84" fill="#FFC02E"/></svg>
+</div>
+<div class="bubble" style="left:1040px; top:560px; width:768px; height:372px; padding:40px 56px; background:#D6E4F5; color:#1A1F2E">
+<p class="num" style="font-size:160px">35K</p>
+<p class="say">content downloads</p>
+<p class="when" style="margin-top:12px">DMI, April 2024 to January 2025, from rewritten website content</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:72px; top:370px"><polygon points="0,0 96,0 11,84" fill="#D6E4F5"/></svg>
+</div>
+<p class="small" style="position:absolute; left:112px; top:972px; width:900px">Full case studies: <a href="https://plainspeakingcomms.com/case-studies/" style="color:#002366">plainspeakingcomms.com/case-studies</a></p>
+</section></div>
+<div class="slide"><section id="skills" style="background:#FDFDFC">
+<h2 style="position:absolute; left:112px; top:96px; width:420px; font-size:120px; color:#002366">What<br>I do</h2>
+<div class="bubble" style="left:112px; top:640px; width:400px; height:230px; padding:32px 44px; background:#FFC02E; color:#1A1F2E">
+<p style="font-size:38px; line-height:1.22; font-weight:600">In English and in Spanish</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:72px; top:228px"><polygon points="0,0 96,0 11,84" fill="#FFC02E"/></svg>
+</div>
+<div style="position:absolute; left:600px; top:96px; width:1208px; display:flex; flex-direction:column; gap:32px">
+<div style="display:flex; gap:40px"><h3 style="width:400px; color:#002366">Strategy and leadership</h3><p style="width:768px; line-height:1.3">Integrated marketing and communications, audience research, channel planning</p></div>
+<div style="display:flex; gap:40px"><h3 style="width:400px; color:#002366">Content and editorial</h3><p style="width:768px; line-height:1.3">Content marketing, content strategy, writing and editing, editorial standards, AP and Chicago style</p></div>
+<div style="display:flex; gap:40px"><h3 style="width:400px; color:#002366">Digital and social</h3><p style="width:768px; line-height:1.3">Social media, boosted posts, email newsletters, website relaunches</p></div>
+<div style="display:flex; gap:40px"><h3 style="width:400px; color:#002366">Media relations</h3><p style="width:768px; line-height:1.3">Journalist relationships, earned coverage, expert interviews</p></div>
+<div style="display:flex; gap:40px"><h3 style="width:400px; color:#002366">Analytics and search</h3><p style="width:768px; line-height:1.3">Performance reporting, SEO and AI search visibility</p></div>
+<div style="display:flex; gap:40px"><h3 style="width:400px; color:#002366">AI and web</h3><p style="width:768px; line-height:1.3">AI tool building, AI use policy, website content management</p></div>
+<div style="display:flex; gap:40px"><h3 style="width:400px; color:#002366">Tools</h3><p style="width:768px; line-height:1.3">Google Analytics 4, Google Search Console, Semrush, WordPress, Drupal, monday.com, ClickUp, Claude</p></div>
+</div>
+</section></div>
+<div class="slide"><section id="odn">
+<div class="story">
+<p class="org">Organization Development Network</p>
+<h2 class="head">A $500 budget and a 30% jump in registrations</h2>
+<p class="lead"><b>The challenge:</b> drive conference registrations through LinkedIn with just $500 to spend on boosted posts.</p>
+<p class="lead"><b>What I led:</b> I bet on one channel instead of spreading the budget thin, and built a disciplined rhythm of posts, weekly emails and a monthly newsletter with one goal: getting people to register. I managed LinkedIn posts and emails in ClickUp.</p>
+<p class="also">Social media strategy, editorial planning, email marketing, paid social</p>
+</div>
+<div class="bubble" style="left:1104px; top:96px; width:704px; height:470px; padding:40px 56px; background:#002366; color:#FDFDFC">
+<p class="num" style="font-size:230px">30%</p>
+<p class="say">more registrations than the year before</p>
+
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:536px; top:468px"><polygon points="0,0 96,0 84,84" fill="#002366"/></svg>
+</div>
+<div class="bubble" style="left:1190px; top:668px; width:618px; height:250px; padding:40px 56px; background:#D6E4F5; color:#1A1F2E">
+<p class="say">364 new LinkedIn followers in 56 days</p><p class="when" style="margin-top:10px">200.8% more than the prior period</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:72px; top:248px"><polygon points="0,0 96,0 11,84" fill="#D6E4F5"/></svg>
+</div>
+</section></div>
+<div class="slide"><section id="nlc">
+<div class="story">
+<p class="org">National League of Cities</p>
+<h2 class="head">Policy made plain, and 36% more monthly views</h2>
+<p class="lead"><b>The challenge:</b> turn complex policy on housing, ARPA, infrastructure and federal advocacy into timely content that city, town and village leaders could use.</p>
+<p class="lead"><b>What I led:</b> I set shared guidelines that pushed writers toward clearer, timelier policy content. I ran the blog, website content workflows in monday.com and GA4 reporting.</p>
+<p class="also">Editorial leadership, content operations, policy communications, GA4 reporting</p>
+</div>
+<img src="images/nlc-cities.jpg" alt="National League of Cities web page for the Cities of Opportunity initiative" style="position:absolute; left:1080px; top:0; width:840px; height:533px; object-fit:cover">
+<div class="bubble" style="left:1350px; top:512px; width:458px; height:430px; padding:36px 44px; background:#FFC02E; color:#1A1F2E">
+<p class="num" style="font-size:136px">36%</p>
+<p class="say">growth in monthly website views</p>
+<p class="when" style="margin-top:12px">July 2022 to July 2023. Sessions averaged 98,000 per month.</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:290px; top:428px"><polygon points="0,0 96,0 84,84" fill="#FFC02E"/></svg>
+</div>
+</section></div>
+<div class="slide"><section id="dmi">
+<div class="story">
+<p class="org">DMI</p>
+<h2 class="head">From online brochure to 35,000 downloads</h2>
+<p class="lead"><b>The challenge:</b> refocus a brochure-style website on the buyers who matter most: federal contract clients and large business organizations.</p>
+<p class="lead"><b>What I led:</b> I managed four direct reports and rebuilt the content, turning expert interviews into case studies, fact sheets and thought leadership. I created monday.com workflows for the website relaunch and its assets.</p>
+<p class="also">Team leadership, project management, website relaunch, content strategy, B2B and federal marketing</p>
+</div>
+<img src="images/dmi-cover.jpg" alt="DMI brochure cover, Organizational Change Management and Cloud Migration" style="position:absolute; left:1080px; top:0; width:840px; height:511px; object-fit:cover">
+<div class="bubble" style="left:1180px; top:450px; width:628px; height:420px; padding:32px 48px; background:#002366; color:#FDFDFC">
+<p class="num" style="font-size:150px">35K</p>
+<p class="say">content downloads</p>
+<p class="when" style="margin-top:12px">April 2024 to January 2025. Site traffic grew 107% year over year in November 2024.</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:72px; top:418px"><polygon points="0,0 96,0 11,84" fill="#002366"/></svg>
+</div>
+</section></div>
+<div class="slide"><section id="quotes">
+<h2 style="position:absolute; left:112px; top:84px; width:820px">In their words</h2>
+<div class="bubble" style="left:112px; top:236px; width:820px; height:500px; padding:36px 56px; background:#002366; color:#FDFDFC">
+<p style="font-size:42px; line-height:1.32; font-weight:600">“As a manager, she puts her people first and is always on the lookout for how she can help team members succeed. … She is a true joy to work for and learn from.”</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:64px; top:498px"><polygon points="0,0 96,0 11,84" fill="#002366"/></svg>
+</div>
+<div style="position:absolute; left:302px; top:756px; width:630px; display:flex; flex-direction:column; gap:2px">
+<h3 style="font-size:32px">Charlie Shifflett</h3>
+<p style="font-size:26px; line-height:1.3; color:#4A5568">Communications strategist and illustrator. Reported to Rebeca at DMI</p>
+</div>
+<div class="bubble" style="left:1010px; top:84px; width:798px; height:320px; padding:36px 56px; background:#FFC02E; color:#1A1F2E">
+<p style="font-size:35px; line-height:1.32; font-weight:600">“She has a way with people which opens up doors and a way with words which fuels the sharing of what she sees once she’s inside.”</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:64px; top:318px"><polygon points="0,0 96,0 11,84" fill="#FFC02E"/></svg>
+</div>
+<div style="position:absolute; left:1200px; top:424px; width:608px; display:flex; flex-direction:column; gap:2px">
+<h3 style="font-size:32px">Keith Recker</h3>
+<p style="font-size:26px; line-height:1.3; color:#4A5568">Editor in chief and co-owner, Table Magazine. Managed Rebeca at HAND/EYE</p>
+</div>
+<div class="bubble" style="left:1010px; top:574px; width:798px; height:280px; padding:36px 56px; background:#D6E4F5; color:#1A1F2E">
+<p style="font-size:35px; line-height:1.32; font-weight:600">“Rebeca is a highly skilled and experienced writer. … She is also a skilled editor, and she has a keen eye for detail.”</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:64px; top:278px"><polygon points="0,0 96,0 11,84" fill="#D6E4F5"/></svg>
+</div>
+<div style="position:absolute; left:1200px; top:874px; width:608px; display:flex; flex-direction:column; gap:2px">
+<h3 style="font-size:32px">Marcela Leon</h3>
+<p style="font-size:26px; line-height:1.3; color:#4A5568">Digital product and project leader. Managed Rebeca at the National League of Cities</p>
+</div>
+<p class="small" style="position:absolute; left:112px; top:972px; width:820px">Excerpts from LinkedIn recommendations: <a href="https://www.linkedin.com/in/rebecaschiller/" style="color:#002366">linkedin.com/in/rebecaschiller</a></p>
+</section></div>
+<div class="slide"><section id="tools">
+<h2 style="position:absolute; left:112px; top:96px; width:640px; font-size:76px">I built free AI tools for communicators</h2>
+<div class="bubble" style="left:112px; top:404px; width:640px; height:300px; padding:36px 52px; background:#002366; color:#FDFDFC">
+<p style="font-size:42px; line-height:1.24; font-weight:600">Reading about AI is easy. Building a tool that has to work teaches you faster.</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:72px; top:298px"><polygon points="0,0 96,0 11,84" fill="#002366"/></svg>
+</div>
+<p style="position:absolute; left:112px; top:812px; width:640px; font-size:30px">So I took on everyday communications problems. The work changed how I advise clients on AI.</p>
+<div style="position:absolute; left:872px; top:96px; width:936px; display:flex; flex-direction:column; gap:28px">
+<div style="display:flex; gap:36px; align-items:center">
+<img src="images/mission-momentum.jpg" alt="Mission Momentum home page, headline: Your copy is doing less than it could be" style="width:380px; height:240px; object-fit:cover">
+<div style="width:520px; display:flex; flex-direction:column; gap:6px"><h3 style="color:#002366">Mission Momentum</h3><p style="font-size:29px; line-height:1.32">Nonprofit copy loses donors for reasons nobody can name. This scores it and rewrites the two weakest sections.</p></div>
+</div>
+<div style="display:flex; gap:36px; align-items:center">
+<img src="images/governai.jpg" alt="GovernAI home page, headline: Draft your nonprofit's AI use policy in fifteen minutes" style="width:380px; height:240px; object-fit:cover">
+<div style="width:520px; display:flex; flex-direction:column; gap:6px"><h3 style="color:#002366">GovernAI</h3><p style="font-size:29px; line-height:1.32">Staff already use AI, often without ground rules. This drafts a policy for the board to review.</p></div>
+</div>
+<div style="display:flex; gap:36px; align-items:center">
+<img src="images/network-momentum.jpg" alt="Network Momentum home page, headline: The people you already know are your fastest path forward" style="width:380px; height:240px; object-fit:cover">
+<div style="width:520px; display:flex; flex-direction:column; gap:6px"><h3 style="color:#002366">Network Momentum</h3><p style="font-size:29px; line-height:1.32">People lose touch with their best contacts. This flags who is going cold and what to do next. I tested it on my own LinkedIn contacts.</p></div>
+</div>
+</div>
+<p class="small" style="position:absolute; left:872px; top:900px; width:936px">Also built: Partner Momentum, Campaign Momentum, Align Momentum, Copy Desk and ten Claude Skills. Free to use; AI features need your own API key. <a href="https://plainspeakingcomms.com/psc-tools" style="color:#002366">plainspeakingcomms.com/psc-tools</a></p>
+</section></div>
+<div class="slide"><section id="samples" style="background:#D6E4F5">
+<h2 style="position:absolute; left:112px; top:84px; width:1696px">Writing and editing</h2>
+<img src="images/handeye-article.jpg" alt="HAND/EYE Magazine article, Something Out of Nothing, by Rebeca Schiller, with a photo of a stitched pink paper dress" style="position:absolute; left:130px; top:232px; width:384px; height:450px; object-fit:cover; transform:rotate(-2deg); box-shadow:0 10px 30px rgba(26,31,46,0.28)">
+<img src="images/newsday-hpv.jpg" alt="Newsday HealthLink article, HPV and the Link to Cervical Cancer, by Rebeca Schiller" style="position:absolute; left:556px; top:240px; width:400px; height:341px; object-fit:cover; transform:rotate(1.5deg); box-shadow:0 10px 30px rgba(26,31,46,0.28)">
+<img src="images/newsday-diplopia.jpg" alt="Newsday HealthLink article, Seeing Double: Treatments and Causes Vary, by Rebeca Schiller" style="position:absolute; left:726px; top:386px; width:220px; height:306px; object-fit:cover; transform:rotate(-3deg); box-shadow:0 10px 30px rgba(26,31,46,0.28)">
+<img src="images/nlc-cities.jpg" alt="National League of Cities web page for the Cities of Opportunity initiative" style="position:absolute; left:996px; top:300px; width:430px; height:273px; object-fit:cover; transform:rotate(-1.5deg); box-shadow:0 10px 30px rgba(26,31,46,0.28)">
+<img src="images/dmi-brochure.jpg" alt="DMI brochure cover, Organizational Change Management and Cloud Migration" style="position:absolute; left:1462px; top:236px; width:340px; height:440px; object-fit:cover; transform:rotate(2.5deg); box-shadow:0 10px 30px rgba(26,31,46,0.28)">
+<div style="position:absolute; left:112px; top:752px; width:384px; display:flex; flex-direction:column; gap:8px"><h3>Arts writing</h3><p style="font-size:28px; line-height:1.32">An artist profile for HAND/EYE Magazine. Artwork courtesy Donna Rhae Marder</p><p style="font-size:28px; line-height:1.3"><a href="https://plainspeakingcomms.com/wp-content/uploads/2026/12/Something-Out-of-Nothing.pdf" style="color:#002366">Something Out of Nothing</a></p></div>
+<div style="position:absolute; left:550px; top:752px; width:384px; display:flex; flex-direction:column; gap:8px"><h3>Health journalism</h3><p style="font-size:28px; line-height:1.32">Two features for Newsday’s HealthLink, reported and written, with physician interviews</p><p style="font-size:28px; line-height:1.3"><a href="https://plainspeakingcomms.com/wp-content/uploads/2026/11/Cervical-Cancer.pdf" style="color:#002366">HPV article</a> and <a href="https://plainspeakingcomms.com/wp-content/uploads/2026/11/Diplopia.pdf" style="color:#002366">Seeing Double</a></p></div>
+<div style="position:absolute; left:988px; top:752px; width:384px; display:flex; flex-direction:column; gap:8px"><h3>Public-sector web</h3><p style="font-size:28px; line-height:1.32">Cities of Opportunity, National League of Cities. Role: editor</p><p style="font-size:28px; line-height:1.3"><a href="https://plainspeakingcomms.com/wp-content/uploads/2026/11/Cities-of-Opportunity.pdf" style="color:#002366">View the page</a></p></div>
+<div style="position:absolute; left:1426px; top:752px; width:384px; display:flex; flex-direction:column; gap:8px"><h3>B2B collateral</h3><p style="font-size:28px; line-height:1.32">Brochure for DMI. Role: editor; interviewed experts</p><p style="font-size:28px; line-height:1.3"><a href="https://plainspeakingcomms.com/wp-content/uploads/2026/11/DMI_4Pager_OCM.pdf" style="color:#002366">View the brochure</a></p></div>
+</section></div>
+<div class="slide"><section id="blog">
+<h2 style="position:absolute; left:112px; top:84px; width:1696px">From the blog</h2>
+<img src="images/blog-ai-policy.jpg" alt="Illustration of a one-page AI use policy approved by the board" style="position:absolute; left:112px; top:224px; width:880px; height:470px; object-fit:cover">
+<div style="position:absolute; left:112px; top:722px; width:880px; display:flex; flex-direction:column; gap:14px">
+<h3 style="font-size:52px; line-height:1.1"><a href="https://plainspeakingcomms.com/nonprofit-ai-policy-ground-rules/" style="color:#002366">Your Staff Is Already Using AI. Here’s How to Set the Ground Rules</a></h3>
+<p>Why nonprofits need a one-page AI policy, backed by sector surveys and real cases</p>
+</div>
+<div style="position:absolute; left:1080px; top:224px; width:728px; display:flex; flex-direction:column; gap:44px">
+<div style="display:flex; gap:32px"><img src="images/blog-strategy.jpg" alt="Brass compass resting on an old map" style="width:300px; height:320px; object-fit:cover"><div style="width:396px; display:flex; flex-direction:column; gap:12px"><h3><a href="https://plainspeakingcomms.com/think-you-have-a-communications-strategy-think-again/" style="color:#002366">Think You Have a Communications Strategy? Think Again.</a></h3><p style="font-size:29px; line-height:1.34">Why busy communications teams mistake tactics for strategy</p></div></div>
+<div style="display:flex; gap:32px"><img src="images/blog-linkedin.jpg" alt="Phone showing the LinkedIn logo, resting on a laptop keyboard" style="width:300px; height:320px; object-fit:cover"><div style="width:396px; display:flex; flex-direction:column; gap:12px"><h3><a href="https://plainspeakingcomms.com/case-study-what-linkedins-algorithm-actually-rewards/" style="color:#002366">What LinkedIn’s Algorithm Actually Rewards</a></h3><p style="font-size:29px; line-height:1.34">Across 36 of my own posts, opinion pieces averaged about 3.5 times the impressions of product links</p></div></div>
+</div>
+<p class="small" style="position:absolute; left:1080px; top:958px; width:728px">More posts: <a href="https://plainspeakingcomms.com/blog/" style="color:#002366">plainspeakingcomms.com/blog</a></p>
+</section></div>
+<div class="slide"><section id="contact" style="background:#002366">
+<div class="bubble" style="left:112px; top:96px; width:1220px; height:370px; padding:40px 64px; background:#FFC02E; color:#1A1F2E">
+<h2 style="font-size:78px; line-height:1.08; color:#1A1F2E">Hiring a content marketing and communications director?</h2>
+<svg aria-hidden="true" width="130" height="110" viewBox="0 0 130 110" style="position:absolute; left:72px; top:368px"><polygon points="0,0 130,0 15,110" fill="#FFC02E"/></svg>
+</div>
+<div class="bubble" style="left:1240px; top:510px; width:568px; height:190px; padding:24px 56px; background:#FDFDFC; color:#002366">
+<p style="font-size:84px; line-height:1; font-weight:700">Let’s talk.</p>
+<svg aria-hidden="true" width="96" height="84" viewBox="0 0 96 84" style="position:absolute; left:400px; top:188px"><polygon points="0,0 96,0 84,84" fill="#FDFDFC"/></svg>
+</div>
+<p style="position:absolute; left:112px; top:660px; width:900px; font-size:38px; line-height:1.36; color:#FDFDFC">I’m looking for a full-time, Director-level content marketing and communications role at a mission-driven nonprofit, association or foundation. Remote or hybrid, based in Washington, DC.</p>
+<div style="position:absolute; left:1240px; top:826px; width:640px; display:flex; flex-direction:column; gap:12px">
+<p style="font-size:40px; line-height:1.25; font-weight:600"><a href="mailto:rebecaschiller@icloud.com" style="color:#FDFDFC">rebecaschiller@icloud.com</a></p>
+<p style="font-size:40px; line-height:1.25; font-weight:600"><a href="https://www.linkedin.com/in/rebecaschiller/" style="color:#FDFDFC">linkedin.com/in/rebecaschiller</a></p>
+</div>
+</section></div>
+</main>
+<a class="pdf" href="Rebeca-Schiller-Portfolio.pdf">Download PDF</a>
+<script>
+var r=document.documentElement;
+function fit(){var s=document.querySelector('.slide');r.style.setProperty('--s',s.clientWidth/1920);}
+fit();addEventListener('resize',fit);
+</script>
+</body>
+</html>
