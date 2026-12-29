@@ -134,7 +134,7 @@ nav a { flex:none; } nav a:hover { color:var(--horizon); text-decoration:underli
 #words .bub { flex:1; font-size:22px; line-height:1.36; font-weight:600; }
 #words figcaption { padding-left:44px; font-size:18px; line-height:1.35; color:var(--slate); min-height:104px; } #words b { display:block; font-size:22px; color:var(--ink); }
 
-#skills { padding-top:0; }
+#skills { padding-top:0; } #skills, #blog { scroll-margin-top:48px; }
 #skills .g { display:grid; grid-template-columns:repeat(3,1fr); gap:38px 44px; margin-top:40px; }
 #skills h3 { color:var(--ocean); padding-top:16px; border-top:3px solid var(--ocean); } #skills .g p { margin-top:6px; }
 #skills .foot { display:grid; grid-template-columns:auto 1fr; gap:20px 48px; align-items:center; margin-top:52px; }
@@ -201,6 +201,11 @@ footer { background:var(--ocean); color:var(--mist); font-size:17px; padding:0 m
   #samples .ph { height:auto; min-height:260px; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .burger span::before, .burger span::after { transition:none !important; } }
+#claude .top { display:grid; grid-template-columns:1fr 1fr; gap:28px clamp(36px,5vw,76px); align-items:start; } #claude .bub p + p { margin-top:8px; }
+#claude .g { display:grid; grid-template-columns:repeat(3,1fr); gap:40px; margin-top:20px; }
+#claude .g > div { padding-top:18px; border-top:3px solid var(--ocean); } #claude h3 { color:var(--ocean); } #claude .g p { margin-top:6px; }
+@media (max-width:960px) { #claude .g { grid-template-columns:1fr 1fr; } }
+@media (max-width:720px) { #claude .top, #claude .g { grid-template-columns:minmax(0,1fr); } #claude .g { gap:28px; } }
 @media print { header { position:static; } * { print-color-adjust:exact; -webkit-print-color-adjust:exact; } }
 </style>
 </head>
@@ -316,6 +321,19 @@ footer { background:var(--ocean); color:var(--mist); font-size:17px; padding:0 m
 <div><img src="images/network-momentum.jpg" alt="Network Momentum home page, headline: The people you already know are your fastest path forward"><h3>Network Momentum</h3><p>People lose touch with their best contacts. This flags who is going cold and what to do next. I tested it on my own LinkedIn contacts.</p></div>
 </div>
 <p>I also built Partner Momentum, Campaign Momentum, Align Momentum, Copy Desk and ten Claude Skills. They’re free to use; AI features need your own API key. <a href="https://plainspeakingcomms.com/psc-tools">Try the tools</a>.</p>
+</div></section>
+
+<section id="claude" class="band"><div class="in">
+<div class="top"><h2>How I work with Claude</h2>
+<div class="bub b1"><p class="say">Claude does the legwork. I make the calls.</p><p>I check the facts, edit for voice and approve everything before it goes out.</p></div></div>
+<div class="g">
+<div><h3>Projects</h3><p>I keep the background, brand rules and source files for each body of work in one place, so every conversation starts with the right context.</p></div>
+<div><h3>Artifacts</h3><p>I turn ideas into things people can open, edit and share: slide decks, documents, trackers and web pages. This portfolio started as one.</p></div>
+<div><h3>Vibe coding</h3><p>I describe what I need in plain English, test it and refine it until it works. That’s how I built my free AI tools and this page, all hosted on GitHub.</p></div>
+<div><h3>Skills</h3><p>I write reusable instructions so good work is repeatable. Ten are <a href="https://plainspeakingcomms.com/psc-tools">free to download</a>, including AP style editing and plain-English GA4 reports.</p></div>
+<div><h3>Workflows</h3><p>I built a seven-agent LinkedIn workflow that researches, drafts and edits. I choose the hook and approve the final post. The idea came from <a href="https://www.linkedin.com/feed/update/urn:li:activity:7540046329004191744/">Daniel Nogueira</a>; the prompts and guardrails are mine.</p></div>
+<div><h3>Scheduled tasks</h3><p>Every weekday morning, Claude pulls my calendar and email into a one-page brief that shows what needs my attention first.</p></div>
+</div>
 </div></section>
 
 <section id="samples" class="band"><div class="in">
